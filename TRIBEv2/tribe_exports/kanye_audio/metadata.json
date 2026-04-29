@@ -1,0 +1,10 @@
+{
+  "name": "kanye_audio",
+  "predictions_shape": [
+    78,
+    20484
+  ],
+  "n_segments": 78,
+  "n_events": 94,
+  "description": "preds shape is (time_seconds, fsaverage5_vertices)"
+}
