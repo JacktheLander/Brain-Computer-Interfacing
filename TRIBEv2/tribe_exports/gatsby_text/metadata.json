@@ -1,0 +1,10 @@
+{
+  "name": "gatsby_text",
+  "predictions_shape": [
+    42,
+    20484
+  ],
+  "n_segments": 42,
+  "n_events": 114,
+  "description": "preds shape is (time_seconds, fsaverage5_vertices)"
+}
