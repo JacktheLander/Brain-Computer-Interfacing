@@ -1,0 +1,22 @@
+{
+  "name": "gatsby_text",
+  "source_export": "tribe_exports/gatsby_text",
+  "prediction_shape_time_by_vertices": [
+    42,
+    20484
+  ],
+  "mne_stc_shape_vertices_by_time": [
+    20484,
+    42
+  ],
+  "mne_subject": "fsaverage5",
+  "tmin": 0.0,
+  "tstep": 1.0,
+  "raw_min": -0.8441870808601379,
+  "raw_max": 1.1102426052093506,
+  "raw_mean": 0.05101193596999022,
+  "raw_std": 0.1678001954198952,
+  "robust_z_fraction_abs_ge_1": 0.32021275606512867,
+  "robust_z_fraction_abs_ge_2": 0.06098952957476683,
+  "robust_z_fraction_abs_ge_3": 0.008246854687979468
+}

@@ -1,0 +1,22 @@
+{
+  "name": "kanye_audio",
+  "source_export": "tribe_exports/kanye_audio",
+  "prediction_shape_time_by_vertices": [
+    78,
+    20484
+  ],
+  "mne_stc_shape_vertices_by_time": [
+    20484,
+    78
+  ],
+  "mne_subject": "fsaverage5",
+  "tmin": 0.0,
+  "tstep": 1.0,
+  "raw_min": -0.9046788215637207,
+  "raw_max": 0.9603232145309448,
+  "raw_mean": 0.05497875433498662,
+  "raw_std": 0.13676063139982525,
+  "robust_z_fraction_abs_ge_1": 0.32771982134899535,
+  "robust_z_fraction_abs_ge_2": 0.09370728373364577,
+  "robust_z_fraction_abs_ge_3": 0.0334857975455515
+}
